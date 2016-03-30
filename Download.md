@@ -1,0 +1,3 @@
+* MAG, Patch SystemC, Binary Linux/x86-64bit AspectC++, and Examples - [PSCV](https://github.com/channgo2203/PSCV)
+* Aspect C++ Compiler [AspectC++-1.2](http://aspectc.org/Download.php)
+* [SystemC Plugin-1.3.8](http://maven.inria.fr/artifactory/plasmalab-public-release/fr/inria/plasmalab/fr.inria.plasmalab.systemc/1.3.8/fr.inria.plasmalab.systemc-1.3.8.jar) and [Plasma Lab-1.3.8](http://plasma-lab.gforge.inria.fr/plasma_lab_bundle/plasmalab/PLASMA_Lab-1.3.8.tar.gz)
